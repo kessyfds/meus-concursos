@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meus concursos</title>
+<style>
+:root{color-scheme:light dark;--fundo:#eef3f1;--cartao:#fff;--texto:#132a26;--suave:#55706a;--linha:#cfdcd8;--verde:#0b6b58;--alerta:#b3261e;--previsto:#4b4fb8}
+@media(prefers-color-scheme:dark){:root{--fundo:#0f1d1a;--cartao:#172925;--texto:#e4efec;--suave:#9bb5af;--linha:#2c443e;--verde:#4fc3a8;--alerta:#ff8a80;--previsto:#a9adff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:15px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:24px 16px}
+h1{margin:0;font-size:1.8rem}
+p{margin:4px 0}
+small,.suave{color:var(--suave)}
+a{color:var(--verde)}
+.numeros,.filtros{display:grid;gap:8px;margin:16px 0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.numeros div{border-top:3px solid var(--verde);background:var(--cartao);padding:8px 12px}
+.numeros b{display:block;font-size:1.8rem}
+input,select{width:100%;padding:9px;font:inherit;color:var(--texto);background:var(--cartao);border:1px solid var(--linha);border-radius:6px}
+article{display:grid;grid-template-columns:96px 1fr;background:var(--cartao);border:1px solid var(--linha);border-radius:8px;margin-bottom:10px;overflow:hidden}
+.prazo{--cor:var(--verde);color:var(--cor);border-right:6px solid var(--cor);padding:14px 8px;text-align:center}
+.prazo b{display:block;font-size:2rem;line-height:1.1}
+.Encerrando{--cor:var(--alerta)}.Previsto{--cor:var(--previsto)}.Suspenso{--cor:var(--suave)}
+.corpo{padding:12px 16px;min-width:0;overflow-wrap:anywhere}
+h2{font-size:1.05rem;margin:0}
+.tag{display:inline-block;border:1px solid var(--linha);border-radius:99px;padding:0 9px;margin:4px 4px 0 0;font-size:.8rem}
+dl{display:flex;flex-wrap:wrap;gap:6px 24px;margin:8px 0}
+dt{font-size:.8rem;color:var(--suave)}dd{margin:0;font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.acoes select{width:auto}
+@media(max-width:520px){article{grid-template-columns:1fr}.prazo{border-right:0;border-bottom:4px solid var(--cor);padding:8px}.prazo b{display:inline;font-size:1.3rem}}
+</style>
+</head>
+<body>
+<main>
+<h1>Meus concursos</h1>
+<p class="suave" id="quando">Carregando…</p>
+<section class="numeros" id="numeros"></section>
+<section class="filtros">
+<input id="busca" type="search" placeholder="Buscar órgão ou cargo" aria-label="Buscar">
+<select id="regiao" aria-label="Região"><option value="">Todas as regiões</option><option>DF</option><option>Entorno</option><option>Goiás</option><option>Nacional</option></select>
+<select id="status" aria-label="Status"><option value="">Todos os status</option><option>Aberto</option><option value="Encerrando">Encerrando em breve</option><option>Previsto</option><option>Suspenso</option></select>
+<select id="tag" aria-label="Perfil"><option value="">Todo o meu perfil</option><option>Farmácia</option><option>Saúde</option><option>Analista</option><option>Nível Superior</option><option value="tele">Menciona teletrabalho</option></select>
+<select id="marca" aria-label="Minha marcação"><option value="">Todas menos descartados</option></select>
+<input id="minimo" type="number" min="0" step="500" placeholder="Salário mínimo (R$)" aria-label="Salário mínimo">
+<select id="ordem" aria-label="Ordenar"><option value="fim">Prazo mais próximo</option><option value="salario">Maior salário</option></select>
+</section>
+<p class="suave" id="total"></p>
+<section id="lista"></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const MARCAS = ["De olho", "Isenção solicitada", "Inscrita", "Descartado"];
+const CHAVE = "concursos-marcas";
+let dados = [], marcas = {};
+try { marcas = JSON.parse(localStorage.getItem(CHAVE)) || {}; } catch {}
+MARCAS.forEach(m => $("marca").add(new Option(m)));
+
+const esc = t => String(t ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const br = d => d ? d.split("-").reverse().join("/") : "a confirmar";
+const limpo = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const hoje = new Date().toLocaleDateString("en-CA");
+const dias = d => Math.round((new Date(d) - new Date(hoje)) / 86400000);
+
+function status(c) {
+  if (c.suspenso) return "Suspenso";
+  if (c.inicio && c.inicio > hoje) return "Previsto";
+  if (c.fim && dias(c.fim) <= 7) return "Encerrando";
+  return "Aberto";
+}
+
+function cartao(c) {
+  const s = status(c);
+  const alvo = s === "Previsto" ? c.inicio : c.fim;
+  const n = alvo ? dias(alvo) : null;
+  const contagem = s === "Suspenso" || n === null ? "<b>–</b>" : n === 0 ? "<b>Hoje</b>" : `<b>${n}</b> ${n === 1 ? "dia" : "dias"}`;
+  const rotulo = { Previsto: "para abrir", Aberto: "para encerrar", Encerrando: "para encerrar", Suspenso: "suspenso" }[s];
+  const salario = c.salario ? "até " + c.salario.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }) : "ver edital";
+  const tags = [c.regiao, ...c.tags, ...(c.teletrabalho ? ["Menciona teletrabalho"] : [])];
+  return `<article>
+  <div class="prazo ${s}">${contagem}<br><small>${rotulo}</small></div>
+  <div class="corpo">
+    <h2>${esc(c.orgao)}</h2>
+    <p>${esc(c.cargos)}</p>
+    ${tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
+    <dl>
+      <div><dt>Remuneração</dt><dd>${salario}</dd></div>
+      <div><dt>Inscrições</dt><dd>${c.inicio ? br(c.inicio) + " a " : "até "}${br(c.fim)}</dd></div>
+      <div><dt>Isenção até</dt><dd>${c.isencao ? br(c.isencao) + (c.isencao < hoje ? " (encerrada)" : "") : "ver edital"}</dd></div>
+      <div><dt>Prova</dt><dd>${br(c.prova)}</dd></div>
+    </dl>
+    <div class="acoes">
+      <a href="${esc(c.link)}" target="_blank" rel="noopener">Ver edital e detalhes</a>
+      <select data-id="${esc(c.id)}" aria-label="Minha marcação"><option value="">Sem marcação</option>${MARCAS.map(m => `<option ${marcas[c.id] === m ? "selected" : ""}>${m}</option>`).join("")}</select>
+    </div>
+  </div></article>`;
+}
+
+function mostrar() {
+  const vivos = dados.filter(c => !c.fim || c.fim >= hoje);
+  const conta = f => vivos.filter(f).length;
+  $("numeros").innerHTML = [
+    ["Abertos agora", conta(c => ["Aberto", "Encerrando"].includes(status(c)))],
+    ["Encerram em 7 dias", conta(c => status(c) === "Encerrando")],
+    ["Previstos", conta(c => status(c) === "Previsto")],
+    ["Citam Farmácia", conta(c => c.tags.includes("Farmácia"))]
+  ].map(([t, n]) => `<div><b>${n}</b>${t}</div>`).join("");
+
+  const q = limpo($("busca").value), r = $("regiao").value, s = $("status").value,
+        t = $("tag").value, m = $("marca").value, min = +$("minimo").value;
+  const lista = vivos.filter(c =>
+    limpo(`${c.orgao} ${c.titulo} ${c.cargos}`).includes(q) &&
+    (!r || c.regiao === r) && (!s || status(c) === s) &&
+    (!t || (t === "tele" ? c.teletrabalho : c.tags.includes(t))) &&
+    (m ? marcas[c.id] === m : marcas[c.id] !== "Descartado") &&
+    (!min || c.salario >= min));
+  lista.sort($("ordem").value === "salario"
+    ? (a, b) => (b.salario || 0) - (a.salario || 0)
+    : (a, b) => (a.fim || "9999").localeCompare(b.fim || "9999"));
+  $("total").textContent = lista.length + " concurso(s) na lista";
+  $("lista").innerHTML = lista.map(cartao).join("") || "<p>Nada com esses filtros. Limpe a busca ou mude a região.</p>";
+}
+
+document.querySelector(".filtros").addEventListener("input", mostrar);
+$("lista").addEventListener("change", e => {
+  const id = e.target.dataset.id;
+  if (!id) return;
+  if (e.target.value) marcas[id] = e.target.value; else delete marcas[id];
+  try { localStorage.setItem(CHAVE, JSON.stringify(marcas)); }
+  catch { alert("O navegador não permitiu salvar a marcação."); }
+  mostrar();
+});
+
+fetch("concursos.json", { cache: "no-store" })
+  .then(r => { if (!r.ok) throw 0; return r.json(); })
+  .then(j => {
+    dados = j.concursos;
+    $("quando").textContent = "Atualizado em " + new Date(j.atualizado_em).toLocaleString("pt-BR");
+    mostrar();
+  })
+  .catch(() => $("quando").textContent = "Não foi possível ler concursos.json. Rode o coletor.py e abra a página por um servidor (veja o passo a passo).");
+</script>
+</body>
+</html>
