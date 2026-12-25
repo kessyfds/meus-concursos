@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T10:00:57+00:00",
+ "atualizado_em": "2026-12-25T09:58:15+00:00",
  "concursos": [
   {
    "id": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
@@ -86,30 +86,6 @@
    "teletrabalho": false,
    "lido_em": "2026-12-24",
    "tags": [
-    "Analista",
-    "Nível Superior"
-   ]
-  },
-  {
-   "id": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
-   "link": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
-   "orgao": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
-   "titulo": "IGESDF - DF anuncia processos seletivos para níveis fundamental, médio e superior",
-   "regiao": "DF",
-   "cargos": "Analista I, Recepcionista, Auxiliar de Manutenção Predial",
-   "nivel": "Fundamental / Médio / Superior",
-   "salario": 4451.35,
-   "inicio": "2026-12-15",
-   "fim": "2026-12-24",
-   "suspenso": false,
-   "isencao": null,
-   "prova": null,
-   "inicio_det": "2026-12-15",
-   "farmacia": false,
-   "teletrabalho": false,
-   "lido_em": "2026-12-24",
-   "tags": [
-    "Saúde",
     "Analista",
     "Nível Superior"
    ]
@@ -215,15 +191,15 @@
    "cargos": "Nutricionista, Professor",
    "nivel": "Superior",
    "salario": 5058.08,
-   "inicio": "2026-12-24",
-   "fim": "2027-01-21",
+   "inicio": "2027-01-20",
+   "fim": "2027-02-19",
    "suspenso": false,
-   "isencao": "2026-12-28",
-   "prova": "2027-02-21",
-   "inicio_det": "2026-12-24",
+   "isencao": "2027-01-26",
+   "prova": null,
+   "inicio_det": "2027-01-20",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-24",
+   "lido_em": "2026-12-25",
    "tags": [
     "Nível Superior"
    ]
@@ -271,6 +247,120 @@
    "lido_em": "2026-12-24",
    "tags": [
     "Analista",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "orgao": "Com1ºDN - Comando do 1º Distrito Naval",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG prorroga seleção para oficiais temporários",
+   "regiao": "Nacional",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": null,
+   "inicio": "2026-09-18",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": null,
+   "prova": null,
+   "inicio_det": "2026-09-18",
+   "farmacia": true,
+   "teletrabalho": false,
+   "lido_em": "2026-12-25",
+   "tags": [
+    "Farmácia",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - AM e RO prorroga inscrições de seleção para Oficiais Temporários",
+   "regiao": "Nacional",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": null,
+   "inicio": "2026-09-18",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": null,
+   "prova": null,
+   "inicio_det": "2026-09-18",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-25",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+   "orgao": "Comando do 7º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 7º Distrito Naval prorroga processo seletivo para 18 vagas de oficiais temporários",
+   "regiao": "Nacional",
+   "cargos": "Oficiais Temporários",
+   "nivel": "Superior",
+   "salario": null,
+   "inicio": "2026-09-18",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": null,
+   "prova": null,
+   "inicio_det": "2026-09-18",
+   "farmacia": true,
+   "teletrabalho": false,
+   "lido_em": "2026-12-25",
+   "tags": [
+    "Farmácia",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+   "orgao": "Marinha do Brasil - Comando do 3º Distrito Naval",
+   "titulo": "Marinha do Brasil - 3º Distrito Naval prorroga seleção para Oficiais Temporários",
+   "regiao": "Nacional",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": null,
+   "inicio": "2026-09-18",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": null,
+   "prova": "2027-02-21",
+   "inicio_det": "2026-09-18",
+   "farmacia": true,
+   "teletrabalho": false,
+   "lido_em": "2026-12-25",
+   "tags": [
+    "Farmácia",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "orgao": "Marinha do Brasil - Comando do 4º Distrito Naval",
+   "titulo": "Marinha do Brasil - 4º Distrito Naval prorroga seleção para oficiais temporários com 26 vagas",
+   "regiao": "Nacional",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": null,
+   "inicio": "2026-09-18",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": null,
+   "prova": null,
+   "inicio_det": "2026-09-18",
+   "farmacia": true,
+   "teletrabalho": false,
+   "lido_em": "2026-12-25",
+   "tags": [
+    "Farmácia",
     "Nível Superior"
    ]
   }
