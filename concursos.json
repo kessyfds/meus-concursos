@@ -1,28 +1,6 @@
 {
- "atualizado_em": "2026-12-28T10:15:45+00:00",
+ "atualizado_em": "2026-12-29T10:02:27+00:00",
  "concursos": [
-  {
-   "id": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
-   "link": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
-   "orgao": "ANPD - Agência Nacional de Proteção de Dados",
-   "titulo": "ANPD - DF abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
-   "regiao": "DF",
-   "cargos": "Especialista em Regulação de Proteção de Dados",
-   "nivel": "Superior",
-   "salario": 17726.42,
-   "inicio": "2026-12-28",
-   "fim": "2027-01-25",
-   "suspenso": false,
-   "isencao": null,
-   "prova": "2027-04-18",
-   "inicio_det": "2026-12-28",
-   "farmacia": false,
-   "teletrabalho": false,
-   "lido_em": "2026-12-27",
-   "tags": [
-    "Nível Superior"
-   ]
-  },
   {
    "id": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
    "link": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
@@ -224,6 +202,72 @@
    "lido_em": "2026-12-27",
    "tags": [
     "Farmácia",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-luziania-go-abre-20-vagas-e-cadastro-reserva-em-processos-seletivos",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-luziania-go-abre-20-vagas-e-cadastro-reserva-em-processos-seletivos",
+   "orgao": "Secretaria Municipal de Educação de Luziânia",
+   "titulo": "Secretaria Municipal de Educação de Luziânia - GO abre 20 vagas e cadastro reserva em processos seletivos",
+   "regiao": "Entorno",
+   "cargos": "Professor de Educação Básica I, Auxiliar em Educação",
+   "nivel": "Fundamental / Superior",
+   "salario": 5130.63,
+   "inicio": "2027-01-04",
+   "fim": "2027-01-06",
+   "suspenso": false,
+   "isencao": null,
+   "prova": null,
+   "inicio_det": null,
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-29",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+   "link": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+   "orgao": "ANPD - Agência Nacional de Proteção de Dados",
+   "titulo": "ANPD abre concurso com 50 vagas de especialista e salário de R$ 17.726,42",
+   "regiao": "Nacional",
+   "cargos": "Especialista em Regulação de Proteção de Dados",
+   "nivel": "Superior",
+   "salario": 17726.42,
+   "inicio": "2026-12-28",
+   "fim": "2027-01-25",
+   "suspenso": false,
+   "isencao": null,
+   "prova": "2027-04-18",
+   "inicio_det": "2026-12-28",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-29",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+   "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+   "orgao": "BCB - Banco Central do Brasil",
+   "titulo": "Banco Central do Brasil abre concurso com 100 vagas de Auditor no DF, RJ e SP",
+   "regiao": "Nacional",
+   "cargos": "Auditor",
+   "nivel": "Superior",
+   "salario": 20000.0,
+   "inicio": "2027-01-04",
+   "fim": "2027-02-04",
+   "suspenso": false,
+   "isencao": "2027-01-06",
+   "prova": "2027-04-11",
+   "inicio_det": "2027-01-04",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-29",
+   "tags": [
     "Nível Superior"
    ]
   },
