@@ -1,28 +1,6 @@
 {
- "atualizado_em": "2026-12-29T10:02:27+00:00",
+ "atualizado_em": "2026-12-30T09:59:20+00:00",
  "concursos": [
-  {
-   "id": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
-   "link": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
-   "orgao": "Cofen - Conselho Federal de Enfermagem",
-   "titulo": "Cofen - DF abre concurso público com salários de R$ 18.950,52 para diversos cargos de nível superior",
-   "regiao": "DF",
-   "cargos": "Vários Cargos",
-   "nivel": "Superior",
-   "salario": 18950.52,
-   "inicio": "2026-11-26",
-   "fim": "2027-01-11",
-   "suspenso": false,
-   "isencao": "2026-11-27",
-   "prova": "2027-02-28",
-   "inicio_det": "2026-11-26",
-   "farmacia": false,
-   "teletrabalho": false,
-   "lido_em": "2026-12-27",
-   "tags": [
-    "Nível Superior"
-   ]
-  },
   {
    "id": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
    "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -40,7 +18,29 @@
    "inicio_det": "2026-12-02",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
+   "link": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior",
+   "orgao": "Cofen - Conselho Federal de Enfermagem",
+   "titulo": "Cofen - DF abre concurso público com salários de R$ 18.950,52 para diversos cargos de nível superior",
+   "regiao": "DF",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": 18950.52,
+   "inicio": "2026-11-26",
+   "fim": "2027-01-11",
+   "suspenso": false,
+   "isencao": "2026-11-27",
+   "prova": "2027-02-28",
+   "inicio_det": "2026-11-26",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-30",
    "tags": [
     "Nível Superior"
    ]
@@ -62,7 +62,7 @@
    "inicio_det": "2026-12-03",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Analista",
     "Nível Superior"
@@ -85,7 +85,7 @@
    "inicio_det": "2027-01-14",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Nível Superior"
    ]
@@ -107,7 +107,7 @@
    "inicio_det": "2027-01-26",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -130,7 +130,7 @@
    "inicio_det": "2027-02-17",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Farmácia",
     "Saúde",
@@ -154,7 +154,7 @@
    "inicio_det": null,
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -199,7 +199,7 @@
    "inicio_det": "2026-12-28",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -288,7 +288,7 @@
    "inicio_det": "2026-12-21",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-27",
+   "lido_em": "2026-12-30",
    "tags": [
     "Analista",
     "Nível Superior"
