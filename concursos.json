@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T09:59:20+00:00",
+ "atualizado_em": "2026-12-31T09:59:51+00:00",
  "concursos": [
   {
    "id": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -19,6 +19,52 @@
    "farmacia": false,
    "teletrabalho": false,
    "lido_em": "2026-12-30",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
+   "link": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
+   "orgao": "SES/DF - Secretaria de Estado de Saúde do Distrito Federal",
+   "titulo": "SES - DF abre concurso com 322 vagas imediatas para especialistas em saúde",
+   "regiao": "DF",
+   "cargos": "Especialista em Saúde",
+   "nivel": "Superior",
+   "salario": 4191.37,
+   "inicio": "2027-02-17",
+   "fim": "2027-03-09",
+   "suspenso": false,
+   "isencao": "2027-01-25",
+   "prova": "2027-05-02",
+   "inicio_det": "2027-02-17",
+   "farmacia": true,
+   "teletrabalho": false,
+   "lido_em": "2026-12-30",
+   "tags": [
+    "Farmácia",
+    "Saúde",
+    "Nível Superior"
+   ]
+  },
+  {
+   "id": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+   "link": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+   "orgao": "AGU - Advocacia-Geral da União",
+   "titulo": "AGU - DF abre concursos com 170 vagas para advogados e procuradores",
+   "regiao": "DF",
+   "cargos": "Vários Cargos",
+   "nivel": "Superior",
+   "salario": 27264.3,
+   "inicio": "2027-05-11",
+   "fim": "2027-06-03",
+   "suspenso": false,
+   "isencao": "2027-01-12",
+   "prova": "2027-03-21",
+   "inicio_det": "2027-05-11",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-31",
    "tags": [
     "Nível Superior"
    ]
@@ -69,6 +115,28 @@
    ]
   },
   {
+   "id": "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+   "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+   "orgao": "DPU - Defensoria Pública da União",
+   "titulo": "Defensoria Pública da União - DF abre concurso com subsídio de R$ 28.955,25",
+   "regiao": "DF",
+   "cargos": "Defensor Público Federal de Segunda Categoria",
+   "nivel": "Superior",
+   "salario": 28955.25,
+   "inicio": "2026-12-31",
+   "fim": "2027-01-25",
+   "suspenso": false,
+   "isencao": "2027-01-05",
+   "prova": "2027-03-14",
+   "inicio_det": "2026-12-31",
+   "farmacia": false,
+   "teletrabalho": false,
+   "lido_em": "2026-12-31",
+   "tags": [
+    "Nível Superior"
+   ]
+  },
+  {
    "id": "https://www.pciconcursos.com.br/noticias/seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura",
    "link": "https://www.pciconcursos.com.br/noticias/seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura",
    "orgao": "SEEC - Secretaria de Estado de Economia do Distrito Federal",
@@ -114,53 +182,6 @@
    ]
   },
   {
-   "id": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
-   "link": "https://www.pciconcursos.com.br/noticias/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
-   "orgao": "SES/DF - Secretaria de Estado de Saúde do Distrito Federal",
-   "titulo": "SES - DF abre concurso com 322 vagas imediatas para especialistas em saúde",
-   "regiao": "DF",
-   "cargos": "Especialista em Saúde",
-   "nivel": "Superior",
-   "salario": 4191.37,
-   "inicio": "2027-02-17",
-   "fim": "2027-03-09",
-   "suspenso": false,
-   "isencao": "2027-01-25",
-   "prova": "2027-05-02",
-   "inicio_det": "2027-02-17",
-   "farmacia": true,
-   "teletrabalho": false,
-   "lido_em": "2026-12-30",
-   "tags": [
-    "Farmácia",
-    "Saúde",
-    "Nível Superior"
-   ]
-  },
-  {
-   "id": "https://www.pciconcursos.com.br/noticias/unb-df-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340",
-   "link": "https://www.pciconcursos.com.br/noticias/unb-df-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340",
-   "orgao": "UnB - Universidade de Brasília",
-   "titulo": "UnB - DF abre seleção para professores substitutos com salários de até R$ 8.340,33",
-   "regiao": "DF",
-   "cargos": "Professor substituto",
-   "nivel": "Superior",
-   "salario": 8340.33,
-   "inicio": null,
-   "fim": "2026-12-30",
-   "suspenso": false,
-   "isencao": null,
-   "prova": null,
-   "inicio_det": null,
-   "farmacia": true,
-   "teletrabalho": false,
-   "lido_em": "2026-12-30",
-   "tags": [
-    "Farmácia",
-    "Nível Superior"
-   ]
-  },
-  {
    "id": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com-salarios-de-ate-5058",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cavalcante-go-abre-concurso-para-cargos-de-nivel-superior-com-salarios-de-ate-5058",
    "orgao": "Prefeitura de Cavalcante",
@@ -177,7 +198,7 @@
    "inicio_det": "2027-01-20",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Nível Superior"
    ]
@@ -311,7 +332,7 @@
    "inicio_det": "2026-09-18",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -334,7 +355,7 @@
    "inicio_det": "2026-09-18",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Nível Superior"
    ]
@@ -356,7 +377,7 @@
    "inicio_det": "2026-09-18",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -379,7 +400,7 @@
    "inicio_det": "2026-09-18",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -402,7 +423,7 @@
    "inicio_det": "2026-09-18",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-28",
+   "lido_em": "2026-12-31",
    "tags": [
     "Farmácia",
     "Nível Superior"
