@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T09:59:51+00:00",
+ "atualizado_em": "2027-01-01T09:59:33+00:00",
  "concursos": [
   {
    "id": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -56,15 +56,15 @@
    "cargos": "Vários Cargos",
    "nivel": "Superior",
    "salario": 27264.3,
-   "inicio": "2027-05-11",
-   "fim": "2027-06-03",
+   "inicio": "2027-01-06",
+   "fim": "2027-01-28",
    "suspenso": false,
    "isencao": "2027-01-12",
    "prova": "2027-03-21",
    "inicio_det": "2027-05-11",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-31",
+   "lido_em": "2027-01-01",
    "tags": [
     "Nível Superior"
    ]
@@ -243,7 +243,7 @@
    "inicio_det": null,
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-29",
+   "lido_em": "2027-01-01",
    "tags": [
     "Nível Superior"
    ]
@@ -265,7 +265,7 @@
    "inicio_det": "2026-12-28",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-29",
+   "lido_em": "2027-01-01",
    "tags": [
     "Nível Superior"
    ]
@@ -287,7 +287,7 @@
    "inicio_det": "2027-01-04",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-29",
+   "lido_em": "2027-01-01",
    "tags": [
     "Nível Superior"
    ]
