@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T09:59:33+00:00",
+ "atualizado_em": "2027-01-02T09:51:26+00:00",
  "concursos": [
   {
    "id": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -8,7 +8,7 @@
    "titulo": "CONFEF - DF abre concurso com 32 vagas e cadastro reserva para níveis médio e superior",
    "regiao": "DF",
    "cargos": "Vários Cargos",
-   "nivel": "Médio / Superior",
+   "nivel": "Médio / Técnico / Superior",
    "salario": 9350.0,
    "inicio": "2026-12-02",
    "fim": "2027-01-11",
@@ -18,7 +18,7 @@
    "inicio_det": "2026-12-02",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Nível Superior"
    ]
@@ -40,7 +40,7 @@
    "inicio_det": "2027-02-17",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Farmácia",
     "Saúde",
@@ -86,7 +86,7 @@
    "inicio_det": "2026-11-26",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Nível Superior"
    ]
@@ -108,7 +108,7 @@
    "inicio_det": "2026-12-03",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Analista",
     "Nível Superior"
@@ -153,7 +153,7 @@
    "inicio_det": "2027-01-14",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Nível Superior"
    ]
@@ -175,7 +175,7 @@
    "inicio_det": "2027-01-26",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -220,7 +220,7 @@
    "inicio_det": "2026-12-28",
    "farmacia": true,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Farmácia",
     "Nível Superior"
@@ -309,7 +309,7 @@
    "inicio_det": "2026-12-21",
    "farmacia": false,
    "teletrabalho": false,
-   "lido_em": "2026-12-30",
+   "lido_em": "2027-01-02",
    "tags": [
     "Analista",
     "Nível Superior"
